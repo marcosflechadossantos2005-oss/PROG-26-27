@@ -6,6 +6,20 @@
     "configurations": [
         {
             "type": "java",
+            "name": "DiagonalPrincipal",
+            "request": "launch",
+            "mainClass": "ud3.ejercicios.DiagonalPrincipal",
+            "projectName": "PROG-26-27_a9760f51"
+        },
+        {
+            "type": "java",
+            "name": "Primitiva",
+            "request": "launch",
+            "mainClass": "ud3.ejercicios.Primitiva",
+            "projectName": "PROG-26-27_a9760f51"
+        },
+        {
+            "type": "java",
             "name": "LeerHastaCorrecto",
             "request": "launch",
             "mainClass": "ud2.ejercicios.excepciones.LeerHastaCorrecto",

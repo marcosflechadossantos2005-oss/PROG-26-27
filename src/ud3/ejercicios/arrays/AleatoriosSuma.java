@@ -1,10 +1,10 @@
-package ud3.ejercicios;
+package ud3.ejercicios.arrays;
 
 import java.util.Arrays;
 import java.util.Random;
 
 /** @author Flecha */
-public class OrdenIverso {
+public class AleatoriosSuma {
     public static void main(String[] args) {
         final int LONGITUD = 10;
         final int MAXRANDOM = 100;
@@ -16,11 +16,13 @@ public class OrdenIverso {
         }
 
         System.out.println(Arrays.toString(numeros));
-
-        for (int i = numeros.length - 1; i >= 0; i--) {
-            System.out.println(numeros[i] + " ");
+        int suma = 0;
+        for (int numero : numeros) {
+            suma += numero;
         }
 
-        System.out.println("\nFin del programa");
+        System.out.println("Suma: " + suma);
+
+        System.out.println("Fin del programa");
     }
 }
